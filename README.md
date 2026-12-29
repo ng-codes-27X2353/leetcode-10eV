@@ -80,9 +80,9 @@ with my interests in engineering and science.
 |:---|:---:|
 | Easy | 18 |
 | Medium | 3 |
-| Hard | 1 |
+| Hard | 2 |
 | Unknown | 0 |
-| **Total** | **22** |
+| **Total** | **23** |
 | Documented Explanations | 0 |
 
 <!-- STATS_END -->
@@ -136,6 +136,7 @@ Browse solutions by difficulty and topic.
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) | — |
 | 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) | — |
 | 2231 | [Largest Number After Digit Swaps by Parity](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) | — |
+| 2551 | [Put Marbles in Bags](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) | — |
 
 <!-- PROBLEM_INDEX_END -->
 

@@ -50,11 +50,12 @@
 </details>
 
 <details>
-<summary><b>🔴 Hard — 1 Problems</b></summary>
+<summary><b>🔴 Hard — 2 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
+| 2551 | [Put Marbles in Bags](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
 
 </details>
 
@@ -64,7 +65,7 @@
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 8 |
+| Arrays | 9 |
 | Binary Search | 3 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
@@ -73,7 +74,7 @@
 | Mathematics | 7 |
 | Recursion | 2 |
 | Sliding Window | 1 |
-| Sorting | 2 |
+| Sorting | 3 |
 | Stacks | 2 |
 | String Matching | 1 |
 | Strings | 8 |
@@ -87,7 +88,7 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 8 Problems</b></summary>
+<summary><b>Arrays — 9 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -99,6 +100,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 66 | [Plus One](66-PlusOne/) | 🟢 Easy | [C++](66-PlusOne/66-PlusOne.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
+| 2551 | [Put Marbles in Bags (inferred)](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
 
 </details>
 
@@ -188,12 +190,13 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Sorting — 2 Problems</b></summary>
+<summary><b>Sorting — 3 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
+| 2551 | [Put Marbles in Bags (inferred)](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
 
 </details>
 
