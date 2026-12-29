@@ -3,10 +3,6 @@
 
 <img src="assets/banner.svg" alt="10eV - Where Logic Meets Energy" width="100%">
 
-### L E E T C O D E  •  A R C H I V E
-
-#### *Where Logic Meets Energy*
-
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -15,13 +11,12 @@
 **THINK · UNDERSTAND · SOLVE · EVOLVE**
 
 ---
-
 [About](#about-10ev) •
 [Statistics](#progress-dashboard) •
 [Solutions](#solution-archive) •
+[Algorithm Atlas](INDEX.md) •
 [Roadmap](#learning-roadmap) •
 [Philosophy](#my-philosophy)
-
 </div>
 
 ## About 10eV
