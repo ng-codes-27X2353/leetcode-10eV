@@ -121,6 +121,10 @@ organized for easy navigation and revision.
 
 <!-- PROBLEM_INDEX_START -->
 
+**[Explore the Algorithm Atlas](INDEX.md)**
+
+Browse solutions by difficulty and topic.
+
 | No. | Problem | Difficulty | Solution | Explanation |
 |:---:|:---|:---:|:---:|:---:|
 | 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) | — |
