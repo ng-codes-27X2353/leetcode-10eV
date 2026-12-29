@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="240" viewBox="0 0 840 240">
+
+<defs>
+  <linearGradient id="bg">
+    <stop offset="0%" stop-color="#07121d"/>
+    <stop offset="100%" stop-color="#17112c"/>
+  </linearGradient>
+  <linearGradient id="neon">
+    <stop offset="0%" stop-color="#00e5ff"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <pattern id="grid" width="35" height="35"
+           patternUnits="userSpaceOnUse">
+    <path d="M35 0H0V35" fill="none"
+          stroke="#294052" stroke-opacity=".25"/>
+  </pattern>
+</defs>
+
+<rect x="1" y="1" width="838" height="238"
+      rx="15" fill="url(#bg)" stroke="#284359"/>
+
+<rect x="2" y="2" width="836" height="236"
+      rx="15" fill="url(#grid)"/>
+
+<rect x="38" y="42" width="150" height="150"
+      rx="9" fill="#0b1b29" stroke="#00e5ff"
+      stroke-width="1.5"/>
+
+<g font-family="monospace">
+  <text x="51" y="64" font-size="17"
+        fill="#00e5ff">10</text>
+  <text x="113" y="123" text-anchor="middle"
+        font-size="58" font-weight="bold"
+        fill="#e6f8ff">Ne</text>
+  <text x="113" y="151" text-anchor="middle"
+        font-size="15" fill="#8dafbf">NEON</text>
+  <text x="113" y="177" text-anchor="middle"
+        font-size="14" fill="#00e5ff">20.180</text>
+</g>
+
+<g font-family="Arial, sans-serif">
+  <text x="225" y="111" font-size="82"
+        font-weight="bold" fill="url(#neon)">10eV</text>
+  <text x="230" y="145" font-size="19"
+        letter-spacing="3" fill="#d7e6f3">
+        LEETCODE ARCHIVE</text>
+  <text x="230" y="178" font-size="17"
+        fill="#8ca1b8">Where Logic Meets Energy</text>
+</g>
+
+<path d="M700 40H798V132" fill="none"
+      stroke="#00e5ff" stroke-width="2" opacity=".6"/>
+<circle cx="798" cy="132" r="4" fill="#00e5ff"/>
+<path d="M650 192H798" stroke="#a78bfa" opacity=".6"/>
+
+</svg>

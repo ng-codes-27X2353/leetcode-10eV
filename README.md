@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# ⚛ ━━━ 10eV ━━━ ⚛
+<img src="assets/banner.svg" alt="10eV - Where Logic Meets Energy" width="100%">
 
 ### L E E T C O D E  •  A R C H I V E
 
@@ -79,24 +79,16 @@ with my interests in engineering and science.
 
 <!-- STATS_START -->
 
-| Category | Problems | Distribution |
-|:---|:---:|:---|
-| 🟢 Easy | 17 | `████████████████░░░░` 81.0% |
-| 🟡 Medium | 3 | `██░░░░░░░░░░░░░░░░░░` 14.3% |
-| 🔴 Hard | 1 | `░░░░░░░░░░░░░░░░░░░░` 4.8% |
-| **Total** | **21** | |
-| Documented explanations | 0 | |
+![10eV Live Dashboard](assets/dashboard.svg)
 
-### Milestone Progress
-
-| Goal | Progress | Status |
-|:---:|:---|:---|
-| 50 | `████████░░░░░░░░░░░░` | 42.0% |
-| 100 | `████░░░░░░░░░░░░░░░░` | 21.0% |
-| 250 | `█░░░░░░░░░░░░░░░░░░░` | 8.4% |
-| 500 | `░░░░░░░░░░░░░░░░░░░░` | 4.2% |
-| 750 | `░░░░░░░░░░░░░░░░░░░░` | 2.8% |
-| 1000 | `░░░░░░░░░░░░░░░░░░░░` | 2.1% |
+| Difficulty | Problems |
+|:---|:---:|
+| Easy | 17 |
+| Medium | 3 |
+| Hard | 1 |
+| Unknown | 0 |
+| **Total** | **21** |
+| Documented Explanations | 0 |
 
 <!-- STATS_END -->
 
