@@ -165,3 +165,222 @@ content = replace_section(content, "PROBLEM_INDEX", index)
 main.write_text(content, encoding="utf-8")
 
 print(f"Successfully indexed {total} problems.")
+
+# ---------------------------------
+# 10eV Difficulty and Topic Index
+# ---------------------------------
+
+from collections import defaultdict
+from urllib.parse import unquote
+
+topic_map = {
+    1: ["Arrays", "Hashing"],
+    2: ["Linked Lists", "Mathematics"],
+    3: ["Strings", "Sliding Window", "Hashing"],
+    4: ["Arrays", "Binary Search"],
+    9: ["Mathematics"],
+    13: ["Strings", "Mathematics", "Hashing"],
+    14: ["Strings"],
+    20: ["Stacks", "Strings"],
+    21: ["Linked Lists", "Recursion"],
+    26: ["Arrays", "Two Pointers"],
+    27: ["Arrays", "Two Pointers"],
+    28: ["Strings", "String Matching"],
+    35: ["Arrays", "Binary Search"],
+    58: ["Strings"],
+    66: ["Arrays", "Mathematics"],
+    67: ["Strings", "Mathematics", "Bit Manipulation"],
+    69: ["Mathematics", "Binary Search"],
+    70: ["Dynamic Programming", "Mathematics"],
+    83: ["Linked Lists"],
+    88: ["Arrays", "Sorting", "Two Pointers"],
+    94: ["Trees", "Stacks", "Recursion"]
+}
+
+rules = {
+    "Trees": r"TreeNode|binary tree",
+    "Linked Lists": r"ListNode|linked list",
+    "Hashing": r"unordered_map|unordered_set",
+    "Stacks": r"\bstack\s*<",
+    "Queues": r"\bqueue\s*<",
+    "Heaps": r"priority_queue",
+    "Arrays": r"\bvector\s*<|\barray\s*<",
+    "Strings": r"\bstring\b",
+    "Sorting": r"\bsort\s*\(",
+    "Binary Search": r"lower_bound|upper_bound|binary_search",
+    "Bit Manipulation": r"__builtin_popcount|__builtin_ctz",
+    "Graphs": r"\bgraph\b|\badjacency\b"
+}
+
+difficulty_groups = defaultdict(list)
+topic_groups = defaultdict(list)
+
+for p in problems:
+
+    difficulty_groups[p["difficulty"]].append(p)
+
+    topics = topic_map.get(p["number"])
+
+    if topics:
+        p["inferred"] = False
+
+    else:
+        source = (
+            root / unquote(p["folder"])
+            / unquote(p["code"])
+        ).read_text(encoding="utf-8")
+
+        material = p["title"] + "\n" + source
+
+        topics = [
+            topic for topic, pattern in rules.items()
+            if re.search(pattern, material, re.IGNORECASE)
+        ]
+
+        if not topics:
+            topics = ["Uncategorized"]
+
+        p["inferred"] = True
+
+    for topic in topics:
+        topic_groups[topic].append(p)
+
+
+def make_table(group, show_inferred=False):
+
+    result = [
+        "| No. | Problem | Difficulty | Solution |",
+        "|:---:|:---|:---:|:---:|"
+    ]
+
+    for p in group:
+
+        folder = p["folder"]
+
+        title = p["title"].replace("|", r"\|")
+
+        if show_inferred and p["inferred"]:
+            title += " (inferred)"
+
+        result.append(
+            f"| {p['number']} | "
+            f"[{title}]({folder}/) | "
+            f"{icons[p['difficulty']]} "
+            f"{p['difficulty']} | "
+            f"[C++]({folder}/{p['code']}) |"
+        )
+
+    return result
+
+
+organized = [
+    '<div align="center">',
+    "",
+    "# 10eV — Algorithm Atlas",
+    "",
+    "### Explore. Understand. Evolve.",
+    "",
+    "[Return to Dashboard](README.md)",
+    "",
+    "</div>",
+    "",
+    "---",
+    "",
+    "## Index by Difficulty",
+    ""
+]
+
+for difficulty in ["Easy", "Medium", "Hard", "Unknown"]:
+
+    group = difficulty_groups[difficulty]
+
+    if not group:
+        continue
+
+    organized.extend([
+        f"<details>",
+        f"<summary><b>{icons[difficulty]} "
+        f"{difficulty} — {len(group)} Problems</b></summary>",
+        ""
+    ])
+
+    organized.extend(make_table(group))
+
+    organized.extend(["", "</details>", ""])
+
+
+organized.extend([
+    "---",
+    "",
+    "## Topic Overview",
+    "",
+    "| Topic | Problems |",
+    "|:---|:---:|"
+])
+
+for topic in sorted(topic_groups):
+
+    organized.append(
+        f"| {topic} | {len(topic_groups[topic])} |"
+    )
+
+
+organized.extend([
+    "",
+    "---",
+    "",
+    "## Index by Topic",
+    "",
+    "Topics may overlap. Automatically inferred topics "
+    "are suggestions based on the selected source code.",
+    ""
+])
+
+for topic in sorted(topic_groups):
+
+    group = topic_groups[topic]
+
+    organized.extend([
+        "<details>",
+        f"<summary><b>{topic} — "
+        f"{len(group)} Problems</b></summary>",
+        ""
+    ])
+
+    organized.extend(make_table(group, True))
+
+    organized.extend(["", "</details>", ""])
+
+
+organized.extend([
+    "---",
+    "",
+    '<div align="center">',
+    "",
+    "10eV — Powered by Curiosity. Driven by Logic.",
+    "",
+    "</div>"
+])
+
+(root / "INDEX.md").write_text(
+    "\n".join(organized) + "\n",
+    encoding="utf-8"
+)
+
+linked_index = [
+    "**[Explore the Algorithm Atlas](INDEX.md)**",
+    "",
+    "Browse solutions by difficulty and topic.",
+    ""
+] + index
+
+content = replace_section(
+    main.read_text(encoding="utf-8"),
+    "PROBLEM_INDEX",
+    linked_index
+)
+
+main.write_text(content, encoding="utf-8")
+
+print("10eV Algorithm Atlas generated successfully.")
+
