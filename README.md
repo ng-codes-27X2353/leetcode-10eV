@@ -79,16 +79,24 @@ with my interests in engineering and science.
 
 <!-- STATS_START -->
 
-The progress dashboard will update automatically
-after repository synchronization is configured.
+| Category | Problems | Distribution |
+|:---|:---:|:---|
+| 🟢 Easy | 17 | `████████████████░░░░` 81.0% |
+| 🟡 Medium | 3 | `██░░░░░░░░░░░░░░░░░░` 14.3% |
+| 🔴 Hard | 1 | `░░░░░░░░░░░░░░░░░░░░` 4.8% |
+| **Total** | **21** | |
+| Documented explanations | 0 | |
 
-| Metric | Progress |
-|:---|:---:|
-| Total Problems | Awaiting Sync |
-| Easy | Awaiting Sync |
-| Medium | Awaiting Sync |
-| Hard | Awaiting Sync |
-| Documented Explanations | Awaiting Sync |
+### Milestone Progress
+
+| Goal | Progress | Status |
+|:---:|:---|:---|
+| 50 | `████████░░░░░░░░░░░░` | 42.0% |
+| 100 | `████░░░░░░░░░░░░░░░░` | 21.0% |
+| 250 | `█░░░░░░░░░░░░░░░░░░░` | 8.4% |
+| 500 | `░░░░░░░░░░░░░░░░░░░░` | 4.2% |
+| 750 | `░░░░░░░░░░░░░░░░░░░░` | 2.8% |
+| 1000 | `░░░░░░░░░░░░░░░░░░░░` | 2.1% |
 
 <!-- STATS_END -->
 
@@ -113,8 +121,29 @@ organized for easy navigation and revision.
 
 <!-- PROBLEM_INDEX_START -->
 
-The problem index will be generated automatically
-once the LeetCode integration is complete.
+| No. | Problem | Difficulty | Solution | Explanation |
+|:---:|:---|:---:|:---:|:---:|
+| 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) | — |
+| 2 | [Add Two Numbers](2-AddTwoNumbers/) | 🟡 Medium | [C++](2-AddTwoNumbers/2-AddTwoNumbers.cpp) | — |
+| 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) | — |
+| 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) | — |
+| 9 | [Palindrome Number](9-PalindromeNumber/) | 🟢 Easy | [C++](9-PalindromeNumber/9-PalindromeNumber.cpp) | — |
+| 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) | — |
+| 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) | — |
+| 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) | — |
+| 21 | [Merge Two Sorted Lists](21-MergeTwoSortedLists/) | 🟢 Easy | [C++](21-MergeTwoSortedLists/21-MergeTwoSortedLists.cpp) | — |
+| 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) | — |
+| 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) | — |
+| 28 | [Find the Index of the First Occurrence in a String](28-FindTheIndexOfTheFirstOccurrenceInAString/) | 🟢 Easy | [C++](28-FindTheIndexOfTheFirstOccurrenceInAString/28-FindTheIndexOfTheFirstOccurrenceInAString.cpp) | — |
+| 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) | — |
+| 58 | [Length of Last Word](58-LengthOfLastWord/) | 🟢 Easy | [C++](58-LengthOfLastWord/58-LengthOfLastWord.cpp) | — |
+| 66 | [Plus One](66-PlusOne/) | 🟢 Easy | [C++](66-PlusOne/66-PlusOne.cpp) | — |
+| 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) | — |
+| 69 | [Sqrt(x)](69-Sqrtx/) | 🟢 Easy | [C++](69-Sqrtx/69-Sqrtx.cpp) | — |
+| 70 | [Climbing Stairs](70-ClimbingStairs/) | 🟢 Easy | [C++](70-ClimbingStairs/70-ClimbingStairs.cpp) | — |
+| 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) | — |
+| 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) | — |
+| 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) | — |
 
 <!-- PROBLEM_INDEX_END -->
 
