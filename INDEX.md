@@ -1,0 +1,257 @@
+<div align="center">
+
+# 10eV — Algorithm Atlas
+
+### Explore. Understand. Evolve.
+
+[Return to Dashboard](README.md)
+
+</div>
+
+---
+
+## Index by Difficulty
+
+<details>
+<summary><b>🟢 Easy — 17 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) |
+| 9 | [Palindrome Number](9-PalindromeNumber/) | 🟢 Easy | [C++](9-PalindromeNumber/9-PalindromeNumber.cpp) |
+| 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
+| 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) |
+| 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |
+| 21 | [Merge Two Sorted Lists](21-MergeTwoSortedLists/) | 🟢 Easy | [C++](21-MergeTwoSortedLists/21-MergeTwoSortedLists.cpp) |
+| 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
+| 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
+| 28 | [Find the Index of the First Occurrence in a String](28-FindTheIndexOfTheFirstOccurrenceInAString/) | 🟢 Easy | [C++](28-FindTheIndexOfTheFirstOccurrenceInAString/28-FindTheIndexOfTheFirstOccurrenceInAString.cpp) |
+| 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
+| 58 | [Length of Last Word](58-LengthOfLastWord/) | 🟢 Easy | [C++](58-LengthOfLastWord/58-LengthOfLastWord.cpp) |
+| 66 | [Plus One](66-PlusOne/) | 🟢 Easy | [C++](66-PlusOne/66-PlusOne.cpp) |
+| 69 | [Sqrt(x)](69-Sqrtx/) | 🟢 Easy | [C++](69-Sqrtx/69-Sqrtx.cpp) |
+| 70 | [Climbing Stairs](70-ClimbingStairs/) | 🟢 Easy | [C++](70-ClimbingStairs/70-ClimbingStairs.cpp) |
+| 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) |
+| 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+| 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) |
+
+</details>
+
+<details>
+<summary><b>🟡 Medium — 3 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 2 | [Add Two Numbers](2-AddTwoNumbers/) | 🟡 Medium | [C++](2-AddTwoNumbers/2-AddTwoNumbers.cpp) |
+| 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
+| 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
+
+</details>
+
+<details>
+<summary><b>🔴 Hard — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
+
+</details>
+
+---
+
+## Topic Overview
+
+| Topic | Problems |
+|:---|:---:|
+| Arrays | 7 |
+| Binary Search | 3 |
+| Bit Manipulation | 1 |
+| Dynamic Programming | 1 |
+| Hashing | 3 |
+| Linked Lists | 3 |
+| Mathematics | 7 |
+| Recursion | 2 |
+| Sliding Window | 1 |
+| Sorting | 1 |
+| Stacks | 2 |
+| String Matching | 1 |
+| Strings | 7 |
+| Trees | 1 |
+| Two Pointers | 3 |
+
+---
+
+## Index by Topic
+
+Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
+
+<details>
+<summary><b>Arrays — 7 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) |
+| 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
+| 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
+| 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
+| 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
+| 66 | [Plus One](66-PlusOne/) | 🟢 Easy | [C++](66-PlusOne/66-PlusOne.cpp) |
+| 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+
+</details>
+
+<details>
+<summary><b>Binary Search — 3 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
+| 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
+| 69 | [Sqrt(x)](69-Sqrtx/) | 🟢 Easy | [C++](69-Sqrtx/69-Sqrtx.cpp) |
+
+</details>
+
+<details>
+<summary><b>Bit Manipulation — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
+
+</details>
+
+<details>
+<summary><b>Dynamic Programming — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 70 | [Climbing Stairs](70-ClimbingStairs/) | 🟢 Easy | [C++](70-ClimbingStairs/70-ClimbingStairs.cpp) |
+
+</details>
+
+<details>
+<summary><b>Hashing — 3 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) |
+| 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
+| 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
+
+</details>
+
+<details>
+<summary><b>Linked Lists — 3 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 2 | [Add Two Numbers](2-AddTwoNumbers/) | 🟡 Medium | [C++](2-AddTwoNumbers/2-AddTwoNumbers.cpp) |
+| 21 | [Merge Two Sorted Lists](21-MergeTwoSortedLists/) | 🟢 Easy | [C++](21-MergeTwoSortedLists/21-MergeTwoSortedLists.cpp) |
+| 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) |
+
+</details>
+
+<details>
+<summary><b>Mathematics — 7 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 2 | [Add Two Numbers](2-AddTwoNumbers/) | 🟡 Medium | [C++](2-AddTwoNumbers/2-AddTwoNumbers.cpp) |
+| 9 | [Palindrome Number](9-PalindromeNumber/) | 🟢 Easy | [C++](9-PalindromeNumber/9-PalindromeNumber.cpp) |
+| 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
+| 66 | [Plus One](66-PlusOne/) | 🟢 Easy | [C++](66-PlusOne/66-PlusOne.cpp) |
+| 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
+| 69 | [Sqrt(x)](69-Sqrtx/) | 🟢 Easy | [C++](69-Sqrtx/69-Sqrtx.cpp) |
+| 70 | [Climbing Stairs](70-ClimbingStairs/) | 🟢 Easy | [C++](70-ClimbingStairs/70-ClimbingStairs.cpp) |
+
+</details>
+
+<details>
+<summary><b>Recursion — 2 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 21 | [Merge Two Sorted Lists](21-MergeTwoSortedLists/) | 🟢 Easy | [C++](21-MergeTwoSortedLists/21-MergeTwoSortedLists.cpp) |
+| 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) |
+
+</details>
+
+<details>
+<summary><b>Sliding Window — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
+
+</details>
+
+<details>
+<summary><b>Sorting — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+
+</details>
+
+<details>
+<summary><b>Stacks — 2 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |
+| 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) |
+
+</details>
+
+<details>
+<summary><b>String Matching — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 28 | [Find the Index of the First Occurrence in a String](28-FindTheIndexOfTheFirstOccurrenceInAString/) | 🟢 Easy | [C++](28-FindTheIndexOfTheFirstOccurrenceInAString/28-FindTheIndexOfTheFirstOccurrenceInAString.cpp) |
+
+</details>
+
+<details>
+<summary><b>Strings — 7 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
+| 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
+| 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) |
+| 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |
+| 28 | [Find the Index of the First Occurrence in a String](28-FindTheIndexOfTheFirstOccurrenceInAString/) | 🟢 Easy | [C++](28-FindTheIndexOfTheFirstOccurrenceInAString/28-FindTheIndexOfTheFirstOccurrenceInAString.cpp) |
+| 58 | [Length of Last Word](58-LengthOfLastWord/) | 🟢 Easy | [C++](58-LengthOfLastWord/58-LengthOfLastWord.cpp) |
+| 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
+
+</details>
+
+<details>
+<summary><b>Trees — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) |
+
+</details>
+
+<details>
+<summary><b>Two Pointers — 3 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
+| 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
+| 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+
+</details>
+
+---
+
+<div align="center">
+
+10eV — Powered by Curiosity. Driven by Logic.
+
+</div>
