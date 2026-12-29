@@ -78,11 +78,11 @@ with my interests in engineering and science.
 
 | Difficulty | Problems |
 |:---|:---:|
-| Easy | 17 |
+| Easy | 18 |
 | Medium | 3 |
 | Hard | 1 |
 | Unknown | 0 |
-| **Total** | **21** |
+| **Total** | **22** |
 | Documented Explanations | 0 |
 
 <!-- STATS_END -->
@@ -135,6 +135,7 @@ Browse solutions by difficulty and topic.
 | 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) | — |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) | — |
 | 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) | — |
+| 2231 | [Largest Number After Digit Swaps by Parity](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) | — |
 
 <!-- PROBLEM_INDEX_END -->
 

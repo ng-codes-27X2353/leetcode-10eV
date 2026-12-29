@@ -13,7 +13,7 @@
 ## Index by Difficulty
 
 <details>
-<summary><b>🟢 Easy — 17 Problems</b></summary>
+<summary><b>🟢 Easy — 18 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -34,6 +34,7 @@
 | 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) |
+| 2231 | [Largest Number After Digit Swaps by Parity](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 
 </details>
 
@@ -63,7 +64,7 @@
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 7 |
+| Arrays | 8 |
 | Binary Search | 3 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
@@ -72,10 +73,10 @@
 | Mathematics | 7 |
 | Recursion | 2 |
 | Sliding Window | 1 |
-| Sorting | 1 |
+| Sorting | 2 |
 | Stacks | 2 |
 | String Matching | 1 |
-| Strings | 7 |
+| Strings | 8 |
 | Trees | 1 |
 | Two Pointers | 3 |
 
@@ -86,7 +87,7 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 7 Problems</b></summary>
+<summary><b>Arrays — 8 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -97,6 +98,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
 | 66 | [Plus One](66-PlusOne/) | 🟢 Easy | [C++](66-PlusOne/66-PlusOne.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+| 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 
 </details>
 
@@ -186,11 +188,12 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Sorting — 1 Problems</b></summary>
+<summary><b>Sorting — 2 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+| 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 
 </details>
 
@@ -214,7 +217,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Strings — 7 Problems</b></summary>
+<summary><b>Strings — 8 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -225,6 +228,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 28 | [Find the Index of the First Occurrence in a String](28-FindTheIndexOfTheFirstOccurrenceInAString/) | 🟢 Easy | [C++](28-FindTheIndexOfTheFirstOccurrenceInAString/28-FindTheIndexOfTheFirstOccurrenceInAString.cpp) |
 | 58 | [Length of Last Word](58-LengthOfLastWord/) | 🟢 Easy | [C++](58-LengthOfLastWord/58-LengthOfLastWord.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
+| 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 
 </details>
 
