@@ -1,1 +1,42 @@
-<AsyncImage query="GitHub repository Actions tab workflow run green successful checkmark interface" aspectRatio="16:9" fit="contain"/>
+
+name: Update 10eV Dashboard
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-10ev-dashboard
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Generate dashboard
+        run: python3 scripts/update_readme.py
+
+      - name: Commit updated README
+        run: |
+          git config user.name "10eV Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add README.md
+
+          if git diff --cached --quiet; then
+            echo "Dashboard is already up to date."
+          else
+            git commit -m "Update 10eV progress dashboard"
+            git push origin HEAD:main
+          fi
