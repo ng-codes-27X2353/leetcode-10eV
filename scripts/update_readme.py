@@ -384,3 +384,227 @@ main.write_text(content, encoding="utf-8")
 
 print("10eV Algorithm Atlas generated successfully.")
 
+
+# ---------------------------------
+# 10eV Neon Visual Dashboard
+# ---------------------------------
+
+assets = root / "assets"
+assets.mkdir(exist_ok=True)
+
+banner = """
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="840" height="240" viewBox="0 0 840 240">
+
+<defs>
+  <linearGradient id="bg">
+    <stop offset="0%" stop-color="#07121d"/>
+    <stop offset="100%" stop-color="#17112c"/>
+  </linearGradient>
+  <linearGradient id="neon">
+    <stop offset="0%" stop-color="#00e5ff"/>
+    <stop offset="100%" stop-color="#a78bfa"/>
+  </linearGradient>
+  <pattern id="grid" width="35" height="35"
+           patternUnits="userSpaceOnUse">
+    <path d="M35 0H0V35" fill="none"
+          stroke="#294052" stroke-opacity=".25"/>
+  </pattern>
+</defs>
+
+<rect x="1" y="1" width="838" height="238"
+      rx="15" fill="url(#bg)" stroke="#284359"/>
+
+<rect x="2" y="2" width="836" height="236"
+      rx="15" fill="url(#grid)"/>
+
+<rect x="38" y="42" width="150" height="150"
+      rx="9" fill="#0b1b29" stroke="#00e5ff"
+      stroke-width="1.5"/>
+
+<g font-family="monospace">
+  <text x="51" y="64" font-size="17"
+        fill="#00e5ff">10</text>
+  <text x="113" y="123" text-anchor="middle"
+        font-size="58" font-weight="bold"
+        fill="#e6f8ff">Ne</text>
+  <text x="113" y="151" text-anchor="middle"
+        font-size="15" fill="#8dafbf">NEON</text>
+  <text x="113" y="177" text-anchor="middle"
+        font-size="14" fill="#00e5ff">20.180</text>
+</g>
+
+<g font-family="Arial, sans-serif">
+  <text x="225" y="111" font-size="82"
+        font-weight="bold" fill="url(#neon)">10eV</text>
+  <text x="230" y="145" font-size="19"
+        letter-spacing="3" fill="#d7e6f3">
+        LEETCODE ARCHIVE</text>
+  <text x="230" y="178" font-size="17"
+        fill="#8ca1b8">Where Logic Meets Energy</text>
+</g>
+
+<path d="M700 40H798V132" fill="none"
+      stroke="#00e5ff" stroke-width="2" opacity=".6"/>
+<circle cx="798" cy="132" r="4" fill="#00e5ff"/>
+<path d="M650 192H798" stroke="#a78bfa" opacity=".6"/>
+
+</svg>
+"""
+
+(assets / "banner.svg").write_text(
+    banner.strip(),
+    encoding="utf-8"
+)
+
+def svg_text(x, y, value, size=16,
+             color="#dbeafe", weight="normal"):
+
+    return (
+        f'<text x="{x}" y="{y}" '
+        f'font-size="{size}" fill="{color}" '
+        f'font-weight="{weight}" '
+        f'font-family="Arial,sans-serif">'
+        f'{value}</text>'
+    )
+
+def svg_bar(x, y, width, value, maximum, color):
+
+    filled = width * min(
+        1, value / max(1, maximum)
+    )
+
+    return (
+        f'<rect x="{x}" y="{y}" width="{width}" '
+        f'height="9" rx="4.5" fill="#213047"/>'
+        f'<rect x="{x}" y="{y}" width="{filled:.2f}" '
+        f'height="9" rx="4.5" fill="{color}"/>'
+    )
+
+parts = [
+    '<svg xmlns="http://www.w3.org/2000/svg" '
+    'width="840" height="420" viewBox="0 0 840 420">',
+
+    '<rect x="1" y="1" width="838" height="418" '
+    'rx="15" fill="#0c1423" stroke="#284359"/>',
+
+    svg_text(25, 34, "10eV / LIVE STATISTICS",
+             16, "#00e5ff", "bold"),
+
+    svg_text(30, 114, total,
+             64, "#ffffff", "bold"),
+
+    svg_text(30, 140, "PROBLEMS SOLVED",
+             15, "#8ca1b8"),
+
+    '<line x1="420" y1="70" x2="420" y2="385" '
+    'stroke="#253950"/>',
+
+    svg_text(450, 85, "MILESTONE TRAJECTORY",
+             16, "#a78bfa", "bold")
+]
+
+colors = {
+    "Easy": "#32d6a0",
+    "Medium": "#ffbd59",
+    "Hard": "#ff5577",
+    "Unknown": "#8ca1b8"
+}
+
+for i, difficulty in enumerate(colors):
+
+    amount = counts[difficulty]
+    y = 177 + i * 53
+
+    parts.append(
+        svg_text(30, y, difficulty,
+                 16, colors[difficulty])
+    )
+
+    parts.append(
+        svg_text(335, y, amount,
+                 16, "#ffffff", "bold")
+    )
+
+    parts.append(
+        svg_bar(30, y + 10, 340,
+                amount, total, colors[difficulty])
+    )
+
+for i, goal in enumerate([50, 100, 250, 500, 750, 1000]):
+
+    y = 115 + i * 45
+    percent = min(100, total * 100 / goal)
+
+    parts.append(
+        svg_text(450, y, goal, 14)
+    )
+
+    parts.append(
+        svg_bar(500, y - 10, 235,
+                total, goal, "#a78bfa")
+    )
+
+    parts.append(
+        svg_text(750, y,
+                 f"{percent:.1f}%",
+                 14, "#a78bfa")
+    )
+
+parts.append(
+    svg_text(450, 389,
+             f"Documented explanations: {explained}",
+             13, "#8ca1b8")
+)
+
+parts.append("</svg>")
+
+(assets / "dashboard.svg").write_text(
+    "\n".join(parts),
+    encoding="utf-8"
+)
+
+visual_stats = [
+    "![10eV Live Dashboard](assets/dashboard.svg)",
+    "",
+    "| Difficulty | Problems |",
+    "|:---|:---:|",
+    f"| Easy | {counts['Easy']} |",
+    f"| Medium | {counts['Medium']} |",
+    f"| Hard | {counts['Hard']} |",
+    f"| Unknown | {counts['Unknown']} |",
+    f"| **Total** | **{total}** |",
+    f"| Documented Explanations | {explained} |"
+]
+
+content = main.read_text(encoding="utf-8")
+
+content = replace_section(
+    content,
+    "STATS",
+    visual_stats
+)
+
+banner_image = (
+    '<img src="assets/banner.svg" '
+    'alt="10eV - Where Logic Meets Energy" '
+    'width="100%">'
+)
+
+if banner_image not in content:
+
+    old_title = "# ⚛ ━━━ 10eV ━━━ ⚛"
+
+    if old_title in content:
+
+        content = content.replace(
+            old_title, banner_image, 1
+        )
+
+    else:
+
+        content = banner_image + "\n\n" + content
+
+main.write_text(content, encoding="utf-8")
+
+print("10eV Neon Visual Dashboard generated.")
