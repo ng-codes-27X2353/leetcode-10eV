@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 8 Problems</b></summary>
+<summary><b>🟡 Medium — 9 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -50,6 +50,7 @@
 | 6 | [Zigzag Conversion](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) |
 | 7 | [Reverse Integer](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) |
 | 8 | [String to Integer (atoi)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) |
+| 11 | [Container With Most Water](11-ContainerWithMostWater/) | 🟡 Medium | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
 | 15 | [3Sum](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
@@ -66,11 +67,10 @@
 </details>
 
 <details>
-<summary><b>⚪ Unknown — 2 Problems</b></summary>
+<summary><b>⚪ Unknown — 1 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
-| 11 | [Container With Most Water](11-ContainerWithMostWater/) | ⚪ Unknown | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
 | 12 | [Integer To Roman](12-IntegerToRoman/) | ⚪ Unknown | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 
 </details>
@@ -112,7 +112,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) |
 | 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
 | 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
-| 11 | [Container With Most Water (inferred)](11-ContainerWithMostWater/) | ⚪ Unknown | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
+| 11 | [Container With Most Water (inferred)](11-ContainerWithMostWater/) | 🟡 Medium | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
 | 15 | [3Sum (inferred)](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
 | 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
