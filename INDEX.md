@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 5 Problems</b></summary>
+<summary><b>🟡 Medium — 6 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -48,6 +48,7 @@
 | 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
 | 5 | [Longest Palindromic Substring](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 6 | [Zigzag Conversion](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) |
+| 7 | [Reverse Integer](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
 </details>
@@ -83,6 +84,7 @@
 | Strings | 10 |
 | Trees | 1 |
 | Two Pointers | 3 |
+| Uncategorized | 1 |
 
 ---
 
@@ -259,6 +261,15 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
 | 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+
+</details>
+
+<details>
+<summary><b>Uncategorized — 1 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 7 | [Reverse Integer (inferred)](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) |
 
 </details>
 
