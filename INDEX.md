@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 7 Problems</b></summary>
+<summary><b>🟡 Medium — 8 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -50,6 +50,7 @@
 | 6 | [Zigzag Conversion](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) |
 | 7 | [Reverse Integer](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) |
 | 8 | [String to Integer (atoi)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) |
+| 15 | [3Sum](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
 </details>
@@ -64,14 +65,24 @@
 
 </details>
 
+<details>
+<summary><b>⚪ Unknown — 2 Problems</b></summary>
+
+| No. | Problem | Difficulty | Solution |
+|:---:|:---|:---:|:---:|
+| 11 | [Container With Most Water](11-ContainerWithMostWater/) | ⚪ Unknown | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
+| 12 | [Integer To Roman](12-IntegerToRoman/) | ⚪ Unknown | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
+
+</details>
+
 ---
 
 ## Topic Overview
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 11 |
-| Binary Search | 3 |
+| Arrays | 13 |
+| Binary Search | 4 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
 | Hashing | 3 |
@@ -79,10 +90,10 @@
 | Mathematics | 7 |
 | Recursion | 2 |
 | Sliding Window | 1 |
-| Sorting | 3 |
+| Sorting | 4 |
 | Stacks | 2 |
 | String Matching | 1 |
-| Strings | 11 |
+| Strings | 12 |
 | Trees | 1 |
 | Two Pointers | 3 |
 | Uncategorized | 1 |
@@ -94,13 +105,15 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 11 Problems</b></summary>
+<summary><b>Arrays — 13 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) |
 | 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
 | 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
+| 11 | [Container With Most Water (inferred)](11-ContainerWithMostWater/) | ⚪ Unknown | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
+| 15 | [3Sum (inferred)](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
 | 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
 | 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
@@ -113,11 +126,12 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Binary Search — 3 Problems</b></summary>
+<summary><b>Binary Search — 4 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
+| 15 | [3Sum (inferred)](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
 | 69 | [Sqrt(x)](69-Sqrtx/) | 🟢 Easy | [C++](69-Sqrtx/69-Sqrtx.cpp) |
 
@@ -198,10 +212,11 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Sorting — 3 Problems</b></summary>
+<summary><b>Sorting — 4 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
+| 15 | [3Sum (inferred)](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 | 2551 | [Put Marbles in Bags (inferred)](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
@@ -228,7 +243,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Strings — 11 Problems</b></summary>
+<summary><b>Strings — 12 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -236,6 +251,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 6 | [Zigzag Conversion (inferred)](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) |
 | 8 | [String to Integer (atoi) (inferred)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) |
+| 12 | [Integer To Roman (inferred)](12-IntegerToRoman/) | ⚪ Unknown | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) |
 | 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |

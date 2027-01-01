@@ -79,10 +79,10 @@ with my interests in engineering and science.
 | Difficulty | Problems |
 |:---|:---:|
 | Easy | 19 |
-| Medium | 7 |
+| Medium | 8 |
 | Hard | 2 |
-| Unknown | 0 |
-| **Total** | **28** |
+| Unknown | 2 |
+| **Total** | **31** |
 | Documented Explanations | 0 |
 
 <!-- STATS_END -->
@@ -123,8 +123,11 @@ Browse solutions by difficulty and topic.
 | 7 | [Reverse Integer](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) | — |
 | 8 | [String to Integer (atoi)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) | — |
 | 9 | [Palindrome Number](9-PalindromeNumber/) | 🟢 Easy | [C++](9-PalindromeNumber/9-PalindromeNumber.cpp) | — |
+| 11 | [Container With Most Water](11-ContainerWithMostWater/) | ⚪ Unknown | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) | — |
+| 12 | [Integer To Roman](12-IntegerToRoman/) | ⚪ Unknown | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) | — |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) | — |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) | — |
+| 15 | [3Sum](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) | — |
 | 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) | — |
 | 21 | [Merge Two Sorted Lists](21-MergeTwoSortedLists/) | 🟢 Easy | [C++](21-MergeTwoSortedLists/21-MergeTwoSortedLists.cpp) | — |
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) | — |
