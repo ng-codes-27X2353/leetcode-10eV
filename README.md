@@ -79,10 +79,10 @@ with my interests in engineering and science.
 | Difficulty | Problems |
 |:---|:---:|
 | Easy | 19 |
-| Medium | 6 |
+| Medium | 7 |
 | Hard | 2 |
 | Unknown | 0 |
-| **Total** | **27** |
+| **Total** | **28** |
 | Documented Explanations | 0 |
 
 <!-- STATS_END -->
@@ -121,6 +121,7 @@ Browse solutions by difficulty and topic.
 | 5 | [Longest Palindromic Substring](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) | — |
 | 6 | [Zigzag Conversion](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) | — |
 | 7 | [Reverse Integer](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) | — |
+| 8 | [String to Integer (atoi)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) | — |
 | 9 | [Palindrome Number](9-PalindromeNumber/) | 🟢 Easy | [C++](9-PalindromeNumber/9-PalindromeNumber.cpp) | — |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) | — |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) | — |

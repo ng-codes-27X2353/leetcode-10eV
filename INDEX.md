@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 6 Problems</b></summary>
+<summary><b>🟡 Medium — 7 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -49,6 +49,7 @@
 | 5 | [Longest Palindromic Substring](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 6 | [Zigzag Conversion](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) |
 | 7 | [Reverse Integer](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) |
+| 8 | [String to Integer (atoi)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
 </details>
@@ -81,7 +82,7 @@
 | Sorting | 3 |
 | Stacks | 2 |
 | String Matching | 1 |
-| Strings | 10 |
+| Strings | 11 |
 | Trees | 1 |
 | Two Pointers | 3 |
 | Uncategorized | 1 |
@@ -227,13 +228,14 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Strings — 10 Problems</b></summary>
+<summary><b>Strings — 11 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
 | 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 6 | [Zigzag Conversion (inferred)](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) |
+| 8 | [String to Integer (atoi) (inferred)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) |
 | 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |
