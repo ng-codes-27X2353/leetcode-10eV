@@ -40,12 +40,13 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 3 Problems</b></summary>
+<summary><b>🟡 Medium — 4 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 2 | [Add Two Numbers](2-AddTwoNumbers/) | 🟡 Medium | [C++](2-AddTwoNumbers/2-AddTwoNumbers.cpp) |
 | 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
+| 5 | [Longest Palindromic Substring](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
 </details>
@@ -66,7 +67,7 @@
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 10 |
+| Arrays | 11 |
 | Binary Search | 3 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
@@ -78,7 +79,7 @@
 | Sorting | 3 |
 | Stacks | 2 |
 | String Matching | 1 |
-| Strings | 8 |
+| Strings | 9 |
 | Trees | 1 |
 | Two Pointers | 3 |
 
@@ -89,12 +90,13 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 10 Problems</b></summary>
+<summary><b>Arrays — 11 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 1 | [Two Sum](1-TwoSum/) | 🟢 Easy | [C++](1-TwoSum/1-TwoSum.cpp) |
 | 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
+| 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
 | 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
 | 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
@@ -222,11 +224,12 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Strings — 8 Problems</b></summary>
+<summary><b>Strings — 9 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) |
+| 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) |
 | 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |

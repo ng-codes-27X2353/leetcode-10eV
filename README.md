@@ -79,10 +79,10 @@ with my interests in engineering and science.
 | Difficulty | Problems |
 |:---|:---:|
 | Easy | 19 |
-| Medium | 3 |
+| Medium | 4 |
 | Hard | 2 |
 | Unknown | 0 |
-| **Total** | **24** |
+| **Total** | **25** |
 | Documented Explanations | 0 |
 
 <!-- STATS_END -->
@@ -118,6 +118,7 @@ Browse solutions by difficulty and topic.
 | 2 | [Add Two Numbers](2-AddTwoNumbers/) | 🟡 Medium | [C++](2-AddTwoNumbers/2-AddTwoNumbers.cpp) | — |
 | 3 | [Longest Substring Without Repeating Characters](3-LongestSubstringWithoutRepeatingCharacters/) | 🟡 Medium | [C++](3-LongestSubstringWithoutRepeatingCharacters/3-LongestSubstringWithoutRepeatingCharacters.cpp) | — |
 | 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) | — |
+| 5 | [Longest Palindromic Substring](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) | — |
 | 9 | [Palindrome Number](9-PalindromeNumber/) | 🟢 Easy | [C++](9-PalindromeNumber/9-PalindromeNumber.cpp) | — |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) | — |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) | — |
