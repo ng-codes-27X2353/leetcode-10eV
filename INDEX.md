@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 10 Problems</b></summary>
+<summary><b>🟡 Medium — 11 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -53,6 +53,7 @@
 | 11 | [Container With Most Water](11-ContainerWithMostWater/) | 🟡 Medium | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
 | 12 | [Integer to Roman](12-IntegerToRoman/) | 🟡 Medium | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 | 15 | [3Sum](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
+| 16 | [3Sum Closest](16-3sumClosest/) | 🟡 Medium | [C++](16-3sumClosest/16-3sumClosest.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
 </details>
@@ -73,7 +74,7 @@
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 13 |
+| Arrays | 14 |
 | Binary Search | 4 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
@@ -82,7 +83,7 @@
 | Mathematics | 7 |
 | Recursion | 2 |
 | Sliding Window | 1 |
-| Sorting | 4 |
+| Sorting | 5 |
 | Stacks | 2 |
 | String Matching | 1 |
 | Strings | 12 |
@@ -97,7 +98,7 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 13 Problems</b></summary>
+<summary><b>Arrays — 14 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -106,6 +107,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 11 | [Container With Most Water (inferred)](11-ContainerWithMostWater/) | 🟡 Medium | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
 | 15 | [3Sum (inferred)](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
+| 16 | [3Sum Closest (inferred)](16-3sumClosest/) | 🟡 Medium | [C++](16-3sumClosest/16-3sumClosest.cpp) |
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
 | 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
 | 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
@@ -204,11 +206,12 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Sorting — 4 Problems</b></summary>
+<summary><b>Sorting — 5 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 15 | [3Sum (inferred)](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
+| 16 | [3Sum Closest (inferred)](16-3sumClosest/) | 🟡 Medium | [C++](16-3sumClosest/16-3sumClosest.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 | 2551 | [Put Marbles in Bags (inferred)](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
