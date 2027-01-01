@@ -13,7 +13,7 @@
 ## Index by Difficulty
 
 <details>
-<summary><b>🟢 Easy — 18 Problems</b></summary>
+<summary><b>🟢 Easy — 19 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -35,6 +35,7 @@
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
+| 3978 | [Unique Middle Element](3978-UniqueMiddleElement/) | 🟢 Easy | [C++](3978-UniqueMiddleElement/3978-UniqueMiddleElement.cpp) |
 
 </details>
 
@@ -65,7 +66,7 @@
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 9 |
+| Arrays | 10 |
 | Binary Search | 3 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
@@ -88,7 +89,7 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 9 Problems</b></summary>
+<summary><b>Arrays — 10 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -101,6 +102,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 | 2551 | [Put Marbles in Bags (inferred)](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
+| 3978 | [Unique Middle Element (inferred)](3978-UniqueMiddleElement/) | 🟢 Easy | [C++](3978-UniqueMiddleElement/3978-UniqueMiddleElement.cpp) |
 
 </details>
 
