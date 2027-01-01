@@ -40,7 +40,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 9 Problems</b></summary>
+<summary><b>🟡 Medium — 10 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -51,6 +51,7 @@
 | 7 | [Reverse Integer](7-ReverseInteger/) | 🟡 Medium | [C++](7-ReverseInteger/7-ReverseInteger.cpp) |
 | 8 | [String to Integer (atoi)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) |
 | 11 | [Container With Most Water](11-ContainerWithMostWater/) | 🟡 Medium | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
+| 12 | [Integer to Roman](12-IntegerToRoman/) | 🟡 Medium | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 | 15 | [3Sum](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
@@ -63,15 +64,6 @@
 |:---:|:---|:---:|:---:|
 | 4 | [Median of Two Sorted Arrays](4-MedianOfTwoSortedArrays/) | 🔴 Hard | [C++](4-MedianOfTwoSortedArrays/4-MedianOfTwoSortedArrays.cpp) |
 | 2551 | [Put Marbles in Bags](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
-
-</details>
-
-<details>
-<summary><b>⚪ Unknown — 1 Problems</b></summary>
-
-| No. | Problem | Difficulty | Solution |
-|:---:|:---|:---:|:---:|
-| 12 | [Integer To Roman](12-IntegerToRoman/) | ⚪ Unknown | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 
 </details>
 
@@ -251,7 +243,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 5 | [Longest Palindromic Substring (inferred)](5-LongestPalindromicSubstring/) | 🟡 Medium | [C++](5-LongestPalindromicSubstring/5-LongestPalindromicSubstring.cpp) |
 | 6 | [Zigzag Conversion (inferred)](6-ZigzagConversion/) | 🟡 Medium | [C++](6-ZigzagConversion/6-ZigzagConversion.cpp) |
 | 8 | [String to Integer (atoi) (inferred)](8-StringToIntegerAtoi/) | 🟡 Medium | [C++](8-StringToIntegerAtoi/8-StringToIntegerAtoi.cpp) |
-| 12 | [Integer To Roman (inferred)](12-IntegerToRoman/) | ⚪ Unknown | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
+| 12 | [Integer to Roman (inferred)](12-IntegerToRoman/) | 🟡 Medium | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) |
 | 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |
