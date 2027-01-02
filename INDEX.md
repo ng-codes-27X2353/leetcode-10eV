@@ -13,7 +13,7 @@
 ## Index by Difficulty
 
 <details>
-<summary><b>🟢 Easy — 19 Problems</b></summary>
+<summary><b>🟢 Easy — 20 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -34,6 +34,7 @@
 | 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
 | 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) |
+| 643 | [Maximum Average Subarray I](643-MaximumAverageSubarrayI/) | 🟢 Easy | [C++](643-MaximumAverageSubarrayI/643-MaximumAverageSubarrayI.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 | 3978 | [Unique Middle Element](3978-UniqueMiddleElement/) | 🟢 Easy | [C++](3978-UniqueMiddleElement/3978-UniqueMiddleElement.cpp) |
 
@@ -74,7 +75,7 @@
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 14 |
+| Arrays | 15 |
 | Binary Search | 4 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
@@ -98,7 +99,7 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 14 Problems</b></summary>
+<summary><b>Arrays — 15 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -113,6 +114,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
 | 66 | [Plus One](66-PlusOne/) | 🟢 Easy | [C++](66-PlusOne/66-PlusOne.cpp) |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) |
+| 643 | [Maximum Average Subarray I (inferred)](643-MaximumAverageSubarrayI/) | 🟢 Easy | [C++](643-MaximumAverageSubarrayI/643-MaximumAverageSubarrayI.cpp) |
 | 2231 | [Largest Number After Digit Swaps by Parity (inferred)](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) |
 | 2551 | [Put Marbles in Bags (inferred)](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) |
 | 3978 | [Unique Middle Element (inferred)](3978-UniqueMiddleElement/) | 🟢 Easy | [C++](3978-UniqueMiddleElement/3978-UniqueMiddleElement.cpp) |

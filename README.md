@@ -78,11 +78,11 @@ with my interests in engineering and science.
 
 | Difficulty | Problems |
 |:---|:---:|
-| Easy | 19 |
+| Easy | 20 |
 | Medium | 11 |
 | Hard | 2 |
 | Unknown | 0 |
-| **Total** | **32** |
+| **Total** | **33** |
 | Documented Explanations | 0 |
 
 <!-- STATS_END -->
@@ -143,6 +143,7 @@ Browse solutions by difficulty and topic.
 | 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) | — |
 | 88 | [Merge Sorted Array](88-MergeSortedArray/) | 🟢 Easy | [C++](88-MergeSortedArray/88-MergeSortedArray.cpp) | — |
 | 94 | [Binary Tree Inorder Traversal](94-BinaryTreeInorderTraversal/) | 🟢 Easy | [C++](94-BinaryTreeInorderTraversal/94-BinaryTreeInorderTraversal.cpp) | — |
+| 643 | [Maximum Average Subarray I](643-MaximumAverageSubarrayI/) | 🟢 Easy | [C++](643-MaximumAverageSubarrayI/643-MaximumAverageSubarrayI.cpp) | — |
 | 2231 | [Largest Number After Digit Swaps by Parity](2231-LargestNumberAfterDigitSwapsByParity/) | 🟢 Easy | [C++](2231-LargestNumberAfterDigitSwapsByParity/2231-LargestNumberAfterDigitSwapsByParity.cpp) | — |
 | 2551 | [Put Marbles in Bags](2551-PutMarblesInBags/) | 🔴 Hard | [C++](2551-PutMarblesInBags/2551-PutMarblesInBags.cpp) | — |
 | 3978 | [Unique Middle Element](3978-UniqueMiddleElement/) | 🟢 Easy | [C++](3978-UniqueMiddleElement/3978-UniqueMiddleElement.cpp) | — |
