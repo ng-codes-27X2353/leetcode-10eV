@@ -41,7 +41,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 13 Problems</b></summary>
+<summary><b>🟡 Medium — 14 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -57,6 +57,7 @@
 | 16 | [3Sum Closest](16-3sumClosest/) | 🟡 Medium | [C++](16-3sumClosest/16-3sumClosest.cpp) |
 | 17 | [Letter Combinations of a Phone Number](17-LetterCombinationsOfAPhoneNumber/) | 🟡 Medium | [C++](17-LetterCombinationsOfAPhoneNumber/17-LetterCombinationsOfAPhoneNumber.cpp) |
 | 18 | [4Sum](18-4sum/) | 🟡 Medium | [C++](18-4sum/18-4sum.cpp) |
+| 19 | [Remove Nth Node From End of List](19-RemoveNthNodeFromEndOfList/) | 🟡 Medium | [C++](19-RemoveNthNodeFromEndOfList/19-RemoveNthNodeFromEndOfList.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
 </details>
@@ -82,7 +83,7 @@
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
 | Hashing | 3 |
-| Linked Lists | 3 |
+| Linked Lists | 4 |
 | Mathematics | 7 |
 | Recursion | 2 |
 | Sliding Window | 1 |
@@ -168,11 +169,12 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Linked Lists — 3 Problems</b></summary>
+<summary><b>Linked Lists — 4 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
 | 2 | [Add Two Numbers](2-AddTwoNumbers/) | 🟡 Medium | [C++](2-AddTwoNumbers/2-AddTwoNumbers.cpp) |
+| 19 | [Remove Nth Node From End of List (inferred)](19-RemoveNthNodeFromEndOfList/) | 🟡 Medium | [C++](19-RemoveNthNodeFromEndOfList/19-RemoveNthNodeFromEndOfList.cpp) |
 | 21 | [Merge Two Sorted Lists](21-MergeTwoSortedLists/) | 🟢 Easy | [C++](21-MergeTwoSortedLists/21-MergeTwoSortedLists.cpp) |
 | 83 | [Remove Duplicates from Sorted List](83-RemoveDuplicatesFromSortedList/) | 🟢 Easy | [C++](83-RemoveDuplicatesFromSortedList/83-RemoveDuplicatesFromSortedList.cpp) |
 

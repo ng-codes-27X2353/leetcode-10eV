@@ -79,10 +79,10 @@ with my interests in engineering and science.
 | Difficulty | Problems |
 |:---|:---:|
 | Easy | 20 |
-| Medium | 13 |
+| Medium | 14 |
 | Hard | 2 |
 | Unknown | 0 |
-| **Total** | **35** |
+| **Total** | **36** |
 | Documented Explanations | 0 |
 
 <!-- STATS_END -->
@@ -131,6 +131,7 @@ Browse solutions by difficulty and topic.
 | 16 | [3Sum Closest](16-3sumClosest/) | 🟡 Medium | [C++](16-3sumClosest/16-3sumClosest.cpp) | — |
 | 17 | [Letter Combinations of a Phone Number](17-LetterCombinationsOfAPhoneNumber/) | 🟡 Medium | [C++](17-LetterCombinationsOfAPhoneNumber/17-LetterCombinationsOfAPhoneNumber.cpp) | — |
 | 18 | [4Sum](18-4sum/) | 🟡 Medium | [C++](18-4sum/18-4sum.cpp) | — |
+| 19 | [Remove Nth Node From End of List](19-RemoveNthNodeFromEndOfList/) | 🟡 Medium | [C++](19-RemoveNthNodeFromEndOfList/19-RemoveNthNodeFromEndOfList.cpp) | — |
 | 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) | — |
 | 21 | [Merge Two Sorted Lists](21-MergeTwoSortedLists/) | 🟢 Easy | [C++](21-MergeTwoSortedLists/21-MergeTwoSortedLists.cpp) | — |
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) | — |
