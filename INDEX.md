@@ -41,7 +41,7 @@
 </details>
 
 <details>
-<summary><b>🟡 Medium — 11 Problems</b></summary>
+<summary><b>🟡 Medium — 12 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -55,6 +55,7 @@
 | 12 | [Integer to Roman](12-IntegerToRoman/) | 🟡 Medium | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 | 15 | [3Sum](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 16 | [3Sum Closest](16-3sumClosest/) | 🟡 Medium | [C++](16-3sumClosest/16-3sumClosest.cpp) |
+| 17 | [Letter Combinations of a Phone Number](17-LetterCombinationsOfAPhoneNumber/) | 🟡 Medium | [C++](17-LetterCombinationsOfAPhoneNumber/17-LetterCombinationsOfAPhoneNumber.cpp) |
 | 67 | [Add Binary](67-AddBinary/) | 🟡 Medium | [C++](67-AddBinary/67-AddBinary.cpp) |
 
 </details>
@@ -75,7 +76,7 @@
 
 | Topic | Problems |
 |:---|:---:|
-| Arrays | 15 |
+| Arrays | 16 |
 | Binary Search | 4 |
 | Bit Manipulation | 1 |
 | Dynamic Programming | 1 |
@@ -87,7 +88,7 @@
 | Sorting | 5 |
 | Stacks | 2 |
 | String Matching | 1 |
-| Strings | 12 |
+| Strings | 13 |
 | Trees | 1 |
 | Two Pointers | 3 |
 | Uncategorized | 1 |
@@ -99,7 +100,7 @@
 Topics may overlap. Automatically inferred topics are suggestions based on the selected source code.
 
 <details>
-<summary><b>Arrays — 15 Problems</b></summary>
+<summary><b>Arrays — 16 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -109,6 +110,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 11 | [Container With Most Water (inferred)](11-ContainerWithMostWater/) | 🟡 Medium | [C++](11-ContainerWithMostWater/11-ContainerWithMostWater.cpp) |
 | 15 | [3Sum (inferred)](15-3sum/) | 🟡 Medium | [C++](15-3sum/15-3sum.cpp) |
 | 16 | [3Sum Closest (inferred)](16-3sumClosest/) | 🟡 Medium | [C++](16-3sumClosest/16-3sumClosest.cpp) |
+| 17 | [Letter Combinations of a Phone Number (inferred)](17-LetterCombinationsOfAPhoneNumber/) | 🟡 Medium | [C++](17-LetterCombinationsOfAPhoneNumber/17-LetterCombinationsOfAPhoneNumber.cpp) |
 | 26 | [Remove Duplicates from Sorted Array](26-RemoveDuplicatesFromSortedArray/) | 🟢 Easy | [C++](26-RemoveDuplicatesFromSortedArray/26-RemoveDuplicatesFromSortedArray.cpp) |
 | 27 | [Remove Element](27-RemoveElement/) | 🟢 Easy | [C++](27-RemoveElement/27-RemoveElement.cpp) |
 | 35 | [Search Insert Position](35-SearchInsertPosition/) | 🟢 Easy | [C++](35-SearchInsertPosition/35-SearchInsertPosition.cpp) |
@@ -240,7 +242,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 </details>
 
 <details>
-<summary><b>Strings — 12 Problems</b></summary>
+<summary><b>Strings — 13 Problems</b></summary>
 
 | No. | Problem | Difficulty | Solution |
 |:---:|:---|:---:|:---:|
@@ -251,6 +253,7 @@ Topics may overlap. Automatically inferred topics are suggestions based on the s
 | 12 | [Integer to Roman (inferred)](12-IntegerToRoman/) | 🟡 Medium | [C++](12-IntegerToRoman/12-IntegerToRoman.cpp) |
 | 13 | [Roman to Integer](13-RomanToInteger/) | 🟢 Easy | [C++](13-RomanToInteger/13-RomanToInteger.cpp) |
 | 14 | [Longest Common Prefix](14-LongestCommonPrefix/) | 🟢 Easy | [C++](14-LongestCommonPrefix/14-LongestCommonPrefix.cpp) |
+| 17 | [Letter Combinations of a Phone Number (inferred)](17-LetterCombinationsOfAPhoneNumber/) | 🟡 Medium | [C++](17-LetterCombinationsOfAPhoneNumber/17-LetterCombinationsOfAPhoneNumber.cpp) |
 | 20 | [Valid Parentheses](20-ValidParentheses/) | 🟢 Easy | [C++](20-ValidParentheses/20-ValidParentheses.cpp) |
 | 28 | [Find the Index of the First Occurrence in a String](28-FindTheIndexOfTheFirstOccurrenceInAString/) | 🟢 Easy | [C++](28-FindTheIndexOfTheFirstOccurrenceInAString/28-FindTheIndexOfTheFirstOccurrenceInAString.cpp) |
 | 58 | [Length of Last Word](58-LengthOfLastWord/) | 🟢 Easy | [C++](58-LengthOfLastWord/58-LengthOfLastWord.cpp) |
